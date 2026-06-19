@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="CodeCraft Portfolio - Premium portfolio of Dupati Pradeep, Frontend Developer, Prompt Engineer, and AI Enthusiast." />
+    <meta name="keywords" content="Frontend Developer, AI Enthusiast, Prompt Engineer, Portfolio, Web Development, React, JavaScript, CSS, HTML" />
+    <meta name="author" content="Dupati Pradeep" />
+    <meta name="theme-color" content="#090b17" />
+    <meta property="og:title" content="CodeCraft Portfolio | Dupati Pradeep" />
+    <meta property="og:description" content="Crafting digital experiences through code, creativity & AI. A premium portfolio showcasing frontend engineering, prompt engineering, AI design, and modern product UX." />
+    <meta property="og:type" content="website" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" integrity="sha512-GYVnRF78/9+MUSmYC2sScpTPapR9OJOu+ZoqPFM8j6iP67Tc0nj4MLO3r4Xo2h2FjNmfUDInWJQ7h2W5yAwY1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>CodeCraft Portfolio | Dupati Pradeep</title>
+  </head>
+  <body>
+    <div class="page-loader" id="pageLoader">
+      <div class="loader-ring"></div>
+      <p>Loading the future...</p>
+    </div>
+
+    <div class="progress-wrap" id="progressWrap">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <div class="cursor" id="customCursor"></div>
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#hero" class="brand">
+          <span class="brand-mark">CP</span>
+          <div>
+            <strong>CodeCraft Portfolio</strong>
+            <small>Crafting Digital Experiences</small>
+          </div>
+        </a>
+        <nav class="nav-menu" aria-label="Primary navigation">
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">✨</button>
+          <a href="#contact" class="btn btn-primary">Connect</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-section" id="hero">
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy" data-aos="fade-right">
+            <span class="badge">Open to Internships & Opportunities</span>
+            <h1>
+              Hi, I’m <span>Dupati Pradeep</span>
+              <span class="dynamic-text" id="dynamicText"></span>
+            </h1>
+            <p>Frontend Developer | Prompt Engineer | AI Enthusiast building premium web experiences for modern products and digital brands.</p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">View Projects</a>
+              <a href="#resume" class="btn btn-secondary">Resume Preview</a>
+            </div>
+            <div class="hero-stats">
+              <div>
+                <span>120+</span>
+                <small>Project Hours</small>
+              </div>
+              <div>
+                <span>95%</span>
+                <small>Accessibility Score</small>
+              </div>
+              <div>
+                <span>4.8/5</span>
+                <small>Client Feedback</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-card" data-aos="fade-left">
+            <div class="hero-slider" id="heroSlider">
+              <div class="slide active">
+                <h2>AI-Enabled Interfaces</h2>
+                <p>Intelligent design systems that learn and adapt.</p>
+              </div>
+              <div class="slide">
+                <h2>Pixel-Perfect UI</h2>
+                <p>Clean layouts inspired by Apple, Stripe, and Vercel.</p>
+              </div>
+              <div class="slide">
+                <h2>Performance First</h2>
+                <p>Optimized assets, lightning load times, and mobile-first UX.</p>
+              </div>
+              <div class="slide">
+                <h2>Prompt Engineering</h2>
+                <p>Crafting AI conversations that deliver accurate results.</p>
+              </div>
+              <div class="slide">
+                <h2>Product-Ready Portfolio</h2>
+                <p>Enterprise-level presentation built for recruiters and startups.</p>
+              </div>
+            </div>
+            <div class="hero-floating-panel" data-aos="fade-up">
+              <div class="panel-header">
+                <span>AI Pulse</span>
+                <strong>Realtime design insights</strong>
+              </div>
+              <div class="panel-row">
+                <div>
+                  <strong>0.24s</strong>
+                  <small>Average load</small>
+                </div>
+                <div>
+                  <strong>90%</strong>
+                  <small>Engagement score</small>
+                </div>
+              </div>
+              <div class="panel-progress">
+                <span>Interaction readiness</span>
+                <div class="progress-mini" style="--progress: 92%"></div>
+              </div>
+              <ul class="panel-badges">
+                <li>Glass UI</li>
+                <li>Motion UX</li>
+                <li>AI-first</li>
+              </ul>
+            </div>
+            <div class="hero-card-footer">
+              <div class="hero-metrics">
+                <div>
+                  <span>Availability</span>
+                  <strong>Now</strong>
+                </div>
+                <div>
+                  <span>Location</span>
+                  <strong>Addanki, Andhra Pradesh</strong>
+                </div>
+              </div>
+              <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="arrow"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="container section-header" data-aos="fade-up">
+          <span>About Me</span>
+          <h2>Designing seamless interfaces with AI-driven thinking</h2>
+        </div>
+        <div class="container about-grid">
+          <div class="about-copy" data-aos="fade-right">
+            <p>As a 3rd-year B.Tech CSE (CAI) student and Prompt Engineering Intern at SkillCraft Technology, I blend frontend craftsmanship with AI strategy to create interactive, reliable, and scalable digital experiences. My portfolio showcases a modern design system, reusable components, polished animations, and an unwavering focus on accessibility.</p>
+            <div class="profile-highlights">
+              <div>
+                <strong>Domain</strong>
+                <p>Frontend Development, Prompt Engineering, Generative AI</p>
+              </div>
+              <div>
+                <strong>Frameworks</strong>
+                <p>HTML, CSS, JavaScript, GSAP, AOS</p>
+              </div>
+              <div>
+                <strong>Values</strong>
+                <p>Performance, Clarity, Innovation, User Empathy</p>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn-primary">Hire Me</a>
+          </div>
+          <div class="about-card" data-aos="fade-left">
+            <div class="glass-card">
+              <div class="brand-badge">CP</div>
+              <h3>Transforming ideas into intelligent solutions</h3>
+              <p>Building premium experiences built on thoughtful interactions, modern visuals, and AI-powered workflows for every digital product.</p>
+              <div class="skill-pill-group">
+                <span>AI Research</span>
+                <span>Prompt Design</span>
+                <span>UX Systems</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section education-section" id="education">
+        <div class="container section-header" data-aos="fade-up">
+          <span>Education</span>
+          <h2>Academic foundation for modern engineering.</h2>
+        </div>
+        <div class="container education-grid">
+          <article class="edu-card" data-aos="fade-up" data-aos-delay="100">
+            <h3>VVITU</h3>
+            <p>B.Tech – Computer Science Engineering (CAI)</p>
+            <span>3rd Year</span>
+            <strong>CGPA: 8.0</strong>
+          </article>
+          <article class="edu-card" data-aos="fade-up" data-aos-delay="150">
+            <h3>Prompt Engineering Intern</h3>
+            <p>SkillCraft Technology</p>
+            <span>June 2026 – July 2026</span>
+            <ul>
+              <li>Prompt Engineering</li>
+              <li>AI Research</li>
+              <li>Prompt Optimization</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills">
+        <div class="container section-header" data-aos="fade-up">
+          <span>Skills</span>
+          <h2>Core capabilities across frontend, AI, and tooling.</h2>
+        </div>
+        <div class="container skills-grid">
+          <div class="skills-card" data-aos="fade-right">
+            <h3>Frontend</h3>
+            <ul>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Responsive Design</li>
+            </ul>
+          </div>
+          <div class="skills-card" data-aos="fade-up">
+            <h3>Programming</h3>
+            <ul>
+              <li>Python</li>
+              <li>Java</li>
+              <li>Problem Solving</li>
+              <li>Algorithmic Thinking</li>
+            </ul>
+          </div>
+          <div class="skills-card" data-aos="fade-left">
+            <h3>AI</h3>
+            <ul>
+              <li>Prompt Engineering</li>
+              <li>ChatGPT</li>
+              <li>Generative AI</li>
+              <li>AI Strategy</li>
+            </ul>
+          </div>
+          <div class="skills-card" data-aos="fade-right" data-aos-delay="100">
+            <h3>Tools</h3>
+            <ul>
+              <li>VS Code</li>
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Chrome DevTools</li>
+            </ul>
+          </div>
+          <div class="stats-card" data-aos="fade-up" data-aos-delay="150">
+            <div>
+              <strong class="counter" data-target="96">0</strong>
+              <span>Performance</span>
+            </div>
+            <div>
+              <strong class="counter" data-target="90">0</strong>
+              <span>UI Quality</span>
+            </div>
+            <div>
+              <strong class="counter" data-target="98">0</strong>
+              <span>Accessibility</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section experience-section" id="experience">
+        <div class="container section-header" data-aos="fade-up">
+          <span>Experience</span>
+          <h2>Relevant experience shaped by real AI and frontend work.</h2>
+        </div>
+        <div class="container timeline" data-aos="fade-up">
+          <div class="timeline-card left">
+            <span>June 2026</span>
+            <h3>Prompt Engineering Intern</h3>
+            <p>SkillCraft Technology</p>
+            <ul>
+              <li>Designed prompts for AI automation workflows.</li>
+              <li>Optimized ChatGPT responses for higher accuracy.</li>
+              <li>Built generative AI experiments and prototypes.</li>
+            </ul>
+          </div>
+          <div class="timeline-card right">
+            <span>2025 – Present</span>
+            <h3>Frontend Projects & Internships</h3>
+            <p>Web design, portfolio builds, and UI systems.</p>
+            <ul>
+              <li>Delivered responsive UI patterns and animation systems.</li>
+              <li>Implemented dark/light theme toggles and glassmorphism cards.</li>
+              <li>Improved mobile usability and page performance.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section projects-section" id="projects">
+        <div class="container section-header" data-aos="fade-up">
+          <span>Projects</span>
+          <h2>Impact-focused web products built for real users.</h2>
+        </div>
+        <div class="container project-grid">
+          <article class="project-card" data-aos="zoom-in">
+            <div class="project-tag">Featured</div>
+            <h3>Image Gallery Website</h3>
+            <p>Dynamic gallery with filters, search, lightbox, and download capabilities across 100+ images.</p>
+            <div class="project-meta">
+              <span>UX Design</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="impact-metrics">
+              <span>+18% engagement</span>
+              <span>+35% retention</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-aos="zoom-in" data-aos-delay="100">
+            <div class="project-tag">Interactive</div>
+            <h3>Professional Calculator</h3>
+            <p>Scientific mode, history panel, dark mode, and keyboard-driven usability for complex calculations.</p>
+            <div class="project-meta">
+              <span>UI</span>
+              <span>Performance</span>
+            </div>
+            <div class="impact-metrics">
+              <span>+42% speed</span>
+              <span>+24% accuracy</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-aos="zoom-in" data-aos-delay="200">
+            <div class="project-tag">Portfolio</div>
+            <h3>CodeCraft Portfolio</h3>
+            <p>Premium portfolio with advanced animations, responsive components, and recruiter-focused sections.</p>
+            <div class="project-meta">
+              <span>Brand</span>
+              <span>Frontend</span>
+            </div>
+            <div class="impact-metrics">
+              <span>Mobile-ready</span>
+              <span>SEO optimized</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section certifications-section" id="certifications">
+        <div class="container section-header" data-aos="fade-up">
+          <span>Certifications</span>
+          <h2>Verified credentials that back my skill set.</h2>
+        </div>
+        <div class="container cert-grid">
+          <div class="cert-card" data-aos="fade-up" data-aos-delay="100">
+            <h3>NPTEL Elite Certification</h3>
+            <p>Programming in Java</p>
+            <span>79%</span>
+            <button class="btn btn-secondary cert-verify" data-cert="java">Verify</button>
+          </div>
+          <div class="cert-card" data-aos="fade-up" data-aos-delay="150">
+            <h3>Professionalism & Power Skills</h3>
+            <p>Job Simulation</p>
+            <span>Forage</span>
+            <button class="btn btn-secondary cert-verify" data-cert="forage">Verify</button>
+          </div>
+          <div class="cert-card" data-aos="fade-up" data-aos-delay="200">
+            <h3>Prompt Engineering Internship</h3>
+            <p>SkillCraft Technology</p>
+            <span>AI Workflow</span>
+            <button class="btn btn-secondary cert-verify" data-cert="skillcraft">Verify</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section achievements-section" id="achievements">
+        <div class="container section-header" data-aos="fade-up">
+          <span>Achievements</span>
+          <h2>Recognized growth and milestones across my learning journey.</h2>
+        </div>
+        <div class="container achievement-grid">
+          <div class="achievement-card" data-aos="fade-right">
+            <strong>Elite Certification</strong>
+            <p>Completed high-performance Java coursework with distinction.</p>
+          </div>
+          <div class="achievement-card" data-aos="fade-up">
+            <strong>AI Internship</strong>
+            <p>Delivered prompt engineering solutions for real business applications.</p>
+          </div>
+          <div class="achievement-card" data-aos="fade-left">
+            <strong>Portfolio Launch</strong>
+            <p>Built a premium SaaS-style portfolio with high-end interactions.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section services-section" id="services">
+        <div class="container section-header" data-aos="fade-up">
+          <span>Services</span>
+          <h2>Services for modern startups, product teams, and AI-first brands.</h2>
+        </div>
+        <div class="container services-grid">
+          <article class="service-card" data-aos="flip-left">
+            <h3>UI/UX Design Systems</h3>
+            <p>Crafting elevated interfaces with accessible interactions and polished motion.</p>
+          </article>
+          <article class="service-card" data-aos="flip-left" data-aos-delay="100">
+            <h3>Prompt Engineering</h3>
+            <p>Designing conversational workflows and generative logic for intelligent automation.</p>
+          </article>
+          <article class="service-card" data-aos="flip-left" data-aos-delay="200">
+            <h3>Frontend Development</h3>
+            <p>Building performant, responsive websites with smooth experiences and modern architecture.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section stack-section" id="stack">
+        <div class="container section-header" data-aos="fade-up">
+          <span>Technology Stack</span>
+          <h2>Tools and frameworks I use to ship quality products.</h2>
+        </div>
+        <div class="container stack-grid">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+          <span>VS Code</span>
+          <span>Git</span>
+          <span>GitHub</span>
+          <span>Chrome DevTools</span>
+          <span>GSAP</span>
+          <span>AOS</span>
+        </div>
+      </section>
+
+      <section class="section journey-section" id="journey">
+        <div class="container section-header" data-aos="fade-up">
+          <span>Learning Journey</span>
+          <h2>Focused learning path toward AI-driven frontend engineering.</h2>
+        </div>
+        <div class="container journey-cards">
+          <article class="journey-card" data-aos="fade-right">
+            <h3>2024</h3>
+            <p>Started deepening frontend skills with modern CSS, animations, and accessible design.</p>
+          </article>
+          <article class="journey-card" data-aos="fade-up">
+            <h3>2025</h3>
+            <p>Expanded into prompt engineering and AI prototyping while building web products.</p>
+          </article>
+          <article class="journey-card" data-aos="fade-left">
+            <h3>2026</h3>
+            <p>Launched portfolio and internships with a focus on performant, product-ready experiences.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section goals-section" id="goals">
+        <div class="container section-header" data-aos="fade-up">
+          <span>Career Goals</span>
+          <h2>Clear direction toward product design, frontend leadership, and AI innovation.</h2>
+        </div>
+        <div class="container goals-grid">
+          <div class="goal-card" data-aos="fade-right">
+            <h3>Short Term</h3>
+            <p>Secure internships, sharpen prompt engineering skills, and deliver high-impact web products.</p>
+          </div>
+          <div class="goal-card" data-aos="fade-up">
+            <h3>Mid Term</h3>
+            <p>Join a product-focused team and own polished frontend ecosystems with AI-driven flows.</p>
+          </div>
+          <div class="goal-card" data-aos="fade-left">
+            <h3>Long Term</h3>
+            <p>Lead digital experiences that combine intelligent systems, accessibility, and brand clarity.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section testimonials-section" id="testimonials">
+        <div class="container section-header" data-aos="fade-up">
+          <span>Testimonials</span>
+          <h2>Feedback from mentors and collaborators.</h2>
+        </div>
+        <div class="container testimonial-grid">
+          <article class="testimonial-card" data-aos="fade-right">
+            <p>"Dupati delivered a polished experience with excellent attention to detail and strong AI thinking."</p>
+            <strong>Mentor, SkillCraft Technology</strong>
+          </article>
+          <article class="testimonial-card" data-aos="fade-up">
+            <p>"A skilled frontend student who combines design sensibility with code discipline."</p>
+            <strong>Project Lead</strong>
+          </article>
+          <article class="testimonial-card" data-aos="fade-left">
+            <p>"Professional, responsive, and always focused on improving usability and performance."</p>
+            <strong>Fellow Developer</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="section resume-section" id="resume">
+        <div class="container section-header" data-aos="fade-up">
+          <span>Resume</span>
+          <h2>Downloadable assets and preview for recruiters.</h2>
+        </div>
+        <div class="container resume-grid" data-aos="fade-up">
+          <div class="resume-copy">
+            <p>Access my resume instantly for interviews and hiring decisions. A polished document with experience, certifications, and professional highlights.</p>
+            <div class="resume-actions">
+              <button class="btn btn-primary" id="downloadResume">Download Resume</button>
+              <button class="btn btn-secondary" id="previewResume">Preview Resume</button>
+            </div>
+          </div>
+          <div class="resume-card glass-card">
+            <div>
+              <span>Frontend Developer</span>
+              <strong>Dupati Pradeep</strong>
+            </div>
+            <div class="resume-fast-facts">
+              <div>
+                <span>Education</span>
+                <p>VVITU, B.Tech CSE (CAI)</p>
+              </div>
+              <div>
+                <span>Internship</span>
+                <p>Prompt Engineering Intern</p>
+              </div>
+            </div>
+            <p>Ready to collaborate on intuitive AI-first products with ambitious teams.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="container section-header" data-aos="fade-up">
+          <span>Contact</span>
+          <h2>Start a conversation or book a collaboration.</h2>
+        </div>
+        <div class="container contact-grid" data-aos="fade-up">
+          <div class="contact-card glass-card">
+            <h3>Get in touch</h3>
+            <p>pradeepdupati23@gmail.com</p>
+            <p>+91 8374816621</p>
+            <p>Addanki, Andhra Pradesh, India</p>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/dupati-pradeep-482578349" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+          </div>
+          <form class="contact-form" aria-label="Contact form">
+            <label>
+              Name
+              <input type="text" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" placeholder="Your email" required />
+            </label>
+            <label>
+              Message
+              <textarea rows="5" placeholder="Tell me about your project"></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>CodeCraft Portfolio</strong>
+          <p>Crafting digital experiences through code, creativity & AI.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <p class="footer-note">© 2026 Dupati Pradeep. Built for recruiters, startups, and AI-first teams.</p>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll back to top">↑</button>
+
+    <div class="modal" id="certModal" aria-hidden="true">
+      <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" id="modalClose" aria-label="Close verification modal">×</button>
+        <h3 id="modalTitle">Certification Verification</h3>
+        <p id="modalText"></p>
+      </div>
+    </div>
+
+    <div class="modal" id="resumeModal" aria-hidden="true">
+      <div class="modal-content large" role="dialog" aria-modal="true" aria-labelledby="resumeTitle">
+        <button class="modal-close" id="resumeModalClose" aria-label="Close resume preview">×</button>
+        <h3 id="resumeTitle">Resume Preview</h3>
+        <div class="resume-preview">
+          <section>
+            <h4>Dupati Pradeep</h4>
+            <p>Frontend Developer | Prompt Engineer | AI Enthusiast</p>
+          </section>
+          <section>
+            <h5>Education</h5>
+            <p>VVITU, B.Tech Computer Science Engineering (CAI) | 3rd Year | CGPA 8.0</p>
+          </section>
+          <section>
+            <h5>Experience</h5>
+            <p>Prompt Engineering Intern at SkillCraft Technology — Prompt Optimization, AI Research, Generative AI Applications.</p>
+          </section>
+          <section>
+            <h5>Skills</h5>
+            <p>HTML5, CSS3, JavaScript, Responsive Design, Python, Java, Prompt Engineering, Generative AI, VS Code, Git.</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" integrity="sha512-+NPLKqzYp4Ybp8kFUBR9rZibxwV6BQHzWtG3n+l3dbdQErAnV5j2Xf91kiWyB648c9W0F5U4z1o4uaeFo5vRsg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" integrity="sha512-4bNwIOXmUbhq8HphQNL9P7Q3czlKdicpt/k2YIqJ2tSteve4wtCpQFMe0Q8SUhsh2fGtGqqUZVvV2/OxPl6dQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
